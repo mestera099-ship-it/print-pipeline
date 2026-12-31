@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One paid order, one print job — Adnan Elmahi</title>
+<meta name="description" content="Automation for small print shops selling personalised books: one paid order becomes exactly one print job. Working build, tested December 2026.">
+<meta name="robots" content="index, follow">
+<style>
+  :root{
+    --bg:#fbf9f6;
+    --ink:#26231f;
+    --muted:#6d675f;
+    --rule:#e4ded4;
+    --accent:#2e6b4f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  .serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;font-weight:400}
+
+  header{
+    border-bottom:1px solid var(--rule);
+    padding:18px 0;
+  }
+  header .wrap{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 24px;
+    align-items:baseline;
+    justify-content:space-between;
+  }
+  .who{line-height:1.35}
+  .who strong{font-size:16px;letter-spacing:.02em}
+  .who span{display:block;color:var(--muted);font-size:14px}
+  .contact{line-height:1.35;text-align:left}
+  .contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+  .contact span{display:block;color:var(--muted);font-size:14px}
+
+  main{padding:40px 0 0}
+  h1{
+    font-size:34px;
+    line-height:1.15;
+    margin:0 0 12px;
+    letter-spacing:-.01em;
+  }
+  .built{
+    color:var(--accent);
+    font-size:15px;
+    margin:0 0 26px;
+  }
+  .lede{margin:0 0 44px;max-width:60ch}
+
+  h2{
+    font-size:24px;
+    line-height:1.25;
+    margin:0 0 18px;
+    letter-spacing:-.01em;
+  }
+  section{margin:0 0 44px}
+
+  ol.how{list-style:none;counter-reset:step;margin:0;padding:0}
+  ol.how li{
+    counter-increment:step;
+    border-top:1px solid var(--rule);
+    padding:16px 0 16px 38px;
+    position:relative;
+  }
+  ol.how li:last-child{border-bottom:1px solid var(--rule)}
+  ol.how li::before{
+    content:counter(step) ".";
+    position:absolute;
+    left:0;
+    top:16px;
+    color:var(--muted);
+    font-size:15px;
+  }
+  ol.how h3{
+    font-size:17px;
+    margin:0 0 6px;
+    font-weight:600;
+  }
+  ol.how p{margin:0;color:var(--muted);font-size:16px}
+
+  figure{margin:0 0 20px}
+  figure img{
+    display:block;
+    width:100%;
+    height:auto;
+    border:1px solid var(--rule);
+    background:#fff;
+  }
+  figcaption{
+    color:var(--muted);
+    font-size:14px;
+    line-height:1.5;
+    margin-top:10px;
+  }
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pair img{
+    display:block;
+    width:100%;
+    height:auto;
+    border:1px solid var(--rule);
+    background:#fff;
+  }
+
+  .not{list-style:none;margin:0;padding:0}
+  .not li{
+    border-top:1px solid var(--rule);
+    padding:14px 0;
+    color:var(--muted);
+    font-size:16px;
+  }
+  .not li:last-child{border-bottom:1px solid var(--rule)}
+  .not strong{color:var(--ink);font-weight:600}
+
+  .price{
+    border-left:3px solid var(--accent);
+    padding:4px 0 4px 16px;
+    margin:0 0 22px;
+    font-size:18px;
+  }
+  .cta{margin:0}
+  .cta a{color:var(--ink);border-bottom:1px solid var(--accent);text-decoration:none}
+
+  footer{
+    border-top:1px solid var(--rule);
+    margin-top:20px;
+    padding:22px 0 40px;
+    color:var(--muted);
+    font-size:14px;
+  }
+  footer .who{color:var(--ink);margin-bottom:8px;font-size:15px}
+  footer .who span{color:var(--muted);font-size:14px}
+  footer p{margin:0}
+
+  @media (max-width:520px){
+    body{font-size:16px}
+    h1{font-size:27px}
+    h2{font-size:21px}
+    main{padding-top:30px}
+    header .wrap{flex-direction:column;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="who">
+      <strong>Adnan Elmahi</strong>
+      <span>Automation and integration</span>
+    </div>
+    <div class="contact">
+      <a href="mailto:mestera099@gmail.com">mestera099@gmail.com</a>
+      <span>Missour, Morocco</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h1 class="serif">One paid order, one print job</h1>
+  <p class="built">Built and tested December 2026</p>
+
+  <p class="lede">For small shops selling personalised colouring books, photo-to-illustration books and custom wall art. Everything on this page comes from a build that ran. The parts that are faked are labelled as faked.</p>
+
+  <section>
+    <h2 class="serif">How it works</h2>
+    <ol class="how">
+      <li>
+        <h3>Order in, checked before anything prints</h3>
+        <p>When Shopify reports a paid order, the personalisation fields, the delivery address and the phone number are checked, and an incomplete order stops there with an alert instead of printing.</p>
+      </li>
+      <li>
+        <h3>Print-ready files</h3>
+        <p>A cover PDF and an interior PDF are built from that order, with the page count and a checksum written down.</p>
+      </li>
+      <li>
+        <h3>Cost, print job, tracking</h3>
+        <p>The printer prices the job before it is submitted, the cost is saved against the order, and the tracking number goes to the customer when the book ships.</p>
+      </li>
+      <li>
+        <h3>The ledger that blocks a double print</h3>
+        <p>Every order gets its own key, so a second delivery of the same order finds the key, is logged as a duplicate, and prints nothing.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2 class="serif">The proof</h2>
+    <figure>
+      <img src="execution-success.png" alt="Execution list of the order-to-print workflow: eight runs on 30 December 2026, every one succeeded." width="1522" height="743">
+      <figcaption>Eight runs of the same workflow on 30 December 2026, every one succeeded.</figcaption>
+    </figure>
+    <p>Ten tests, ten passing, including double delivery, a forged webhook, a missing field, a renderer failure and a rejected print job. Each result was read from the order ledger, the printer's job list and the alert log after the run.</p>
+  </section>
+
+  <section>
+    <h2 class="serif">What this is not</h2>
+    <ul class="not">
+      <li><strong>The print API is mocked in this demo.</strong> No book was printed or shipped, and the 8.28 cost in the tests is the mock placeholder, not a real print price.</li>
+      <li><strong>The artwork is placeholder geometry.</strong> The pages in the sample PDF are circles and squares, not a real colouring page.</li>
+      <li><strong>A real shop needs its own accounts:</strong> your Shopify, your printer, your personalisation app. Nothing here runs on anyone else's login.</li>
+      <li><strong>It has not been run against a real printer account or a real personalisation app yet.</strong> One real order on your accounts is how that gets proved, and that is what the first week is for.</li>
+    </ul>
+    <figure style="margin-top:22px">
+      <div class="pair">
+        <img src="interior-page-1.png" alt="Sample interior page one: a single outlined circle on a white page." width="660" height="660">
+        <img src="interior-page-2.png" alt="Sample interior page two: an outlined circle and square on a white page." width="660" height="660">
+      </div>
+      <figcaption>Two pages from the sample interior the pipeline produced. Placeholder geometry, not real artwork.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2 class="serif">What it costs</h2>
+    <p class="price">$150 for the first shop, delivered in a week. $450 after.</p>
+    <p class="cta">Email <a href="mailto:mestera099@gmail.com">mestera099@gmail.com</a> to start.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="who">
+      <strong>Adnan Elmahi</strong>
+      <span>Automation and integration · mestera099@gmail.com · Missour, Morocco</span>
+    </div>
+    <p>Checked 30 December 2026. Mocked print API, placeholder artwork, no real printing.</p>
+  </div>
+</footer>
+
+</body>
+</html>
